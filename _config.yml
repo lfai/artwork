@@ -3,6 +3,7 @@ project_name: LF AI & Data Foundation
 primary_logo: other/lfaidata/horizontal/color/lfaidata-horizontal-color.svg
 header_logo: other/lfaidata/horizontal/white/lfaidata-horizontal-white.svg
 github_repo: https://github.com/lfai/artwork
+repository: lfai/artwork
 header_image: assets/img/header-background.jpg
 theme_color_1: 0066d7
 theme_color_2: 133e76

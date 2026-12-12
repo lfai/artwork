@@ -1,37 +1,41 @@
-title: LF AI & Data Foundation Logos and Artwork
-description: >-
-  Logos and artwork for LF AI & Data Foundation and it's hosted projects
-
 # Settings
+project_name: LF AI & Data Foundation
 primary_logo: other/lfaidata/horizontal/color/lfaidata-horizontal-color.svg
 header_logo: other/lfaidata/horizontal/white/lfaidata-horizontal-white.svg
 github_repo: https://github.com/lfai/artwork
 header_image: assets/img/header-background.jpg
-theme_color_1: 3a56e9
-theme_color_2: 008f65
+theme_color_1: 0066d7
+theme_color_2: 133e76
+contact_email: support@lfaidata.foundation
+font_stylesheet: https://fonts.googleapis.com/css?family=Open+Sans:700,400%7CBitter:700,400&display=swap&ver=7.1.5
+font_heading: 'Bitter'
+font_body: 'Open Sans'
+ga_tracking_id: 360578303
+
+# categories of logos, for grouping on main logo page. Must match level: in front matter of each logoset README.md file
 logo_categories:
   - Projects
   - Working Groups
   - Other Artwork
-ga_tracking_id: 360578303
-clotributor_category_default: Visual Effects and Computer Graphics
+  - Archived
 
+# maps each directory to a category and level by default so you don't need to specific this in each one; can be overriden however in each directory's README.md file frontmatter
 defaults:
   - scope:
-      path: "other"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "other"
+      type: "pages"
     values:
       layout: "logos"
       level: "Other Artwork"
   - scope:
-      path: "projects"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "projects"
+      type: "pages"
     values:
       layout: "logos"
       level: "Projects"
   - scope:
-      path: "working-groups"     # directory (relative to site root)
-      type: "pages"    # usually "pages"
+      path: "working-groups"
+      type: "pages"
     values:
       layout: "logos"
       level: "Working Groups"
@@ -40,9 +44,13 @@ defaults:
 readme_index:
   with_frontmatter: true
 theme: artwork-template
+sass:
+  style: compressed
 exclude:
-  - vendor
-  - node_modules
   - Gemfile
   - Gemfile.lock
-  - lfess-artwork
+  - scripts/
+  - .githooks/
+  - .pre-commit-config.yaml
+  - .rubocop.yml
+  - vendor/

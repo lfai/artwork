@@ -6,6 +6,9 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     steps:
       - uses: jmertic/lfx-tac-actions@947e14aec393632860682fad1cb9684bbd21a97f # 20261202
         with:

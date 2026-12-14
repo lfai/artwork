@@ -21,4 +21,4 @@ jobs:
         env:
           repository: ${{ github.repository }}
           ref: ${{ github.ref }}
-          token: ${{ steps.app-token.outputs.token }}
+          token: ${{ secrets.GITHUB_TOKEN }}
